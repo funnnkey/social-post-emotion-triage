@@ -1,0 +1,32 @@
+{
+  "rules": {
+    "acc": 0.414,
+    "macro_f1": 0.345,
+    "per_class": {
+      "anger": 0.368,
+      "joy": 0.465,
+      "optimism": 0.083,
+      "sadness": 0.464
+    }
+  },
+  "tfidf": {
+    "acc": 0.658,
+    "macro_f1": 0.595,
+    "per_class": {
+      "anger": 0.758,
+      "joy": 0.634,
+      "optimism": 0.382,
+      "sadness": 0.606
+    }
+  },
+  "llm": {
+    "acc": 0.684,
+    "macro_f1": 0.619,
+    "per_class": {
+      "anger": 0.822,
+      "joy": 0.561,
+      "optimism": 0.375,
+      "sadness": 0.717
+    }
+  }
+}
