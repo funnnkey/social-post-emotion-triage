@@ -1,0 +1,5 @@
+pandas>=2.0
+scikit-learn>=1.3
+pyarrow>=14.0
+llama-cpp-python>=0.2.80   # only needed for the local GGUF backend
+# openai>=1.30            # only needed for the OpenAI-compatible backend
